@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — Documents Hive (DocHive)</title>
-  <meta name="description" content="Privacy Policy for Documents Hive (DocHive) mobile application. Learn how DocHive handles your documents locally and protects your personal data." />
+  <title>Privacy Policy &amp; EULA — Documents Hive (DocHive)</title>
+  <meta name="description" content="Privacy Policy (DPDP Act, 2023 Compliant) and End User License Agreement (EULA) for Documents Hive (DocHive) mobile application on Android and iOS." />
   <link rel="icon" type="image/svg+xml" href="/vite.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -213,18 +213,22 @@
 
     h1 {
       margin: 0 0 1rem;
-      font-size: clamp(1.75rem, 3.2vw, 2.45rem);
+      font-size: clamp(1.7rem, 3.2vw, 2.35rem);
       line-height: 1.2;
       font-weight: 800;
       letter-spacing: -0.025em;
       color: var(--text-primary);
     }
 
-    .meta-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.65rem 1.25rem;
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.55rem 1.5rem;
       margin-bottom: 1.35rem;
+      padding: 0.95rem 1.15rem;
+      border-radius: 14px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
       font-size: 0.875rem;
       color: var(--text-muted);
     }
@@ -273,9 +277,15 @@
     }
 
     .toc {
-      padding: 1.15rem 2rem;
+      padding: 1.25rem 2rem;
       background: var(--surface-subtle);
       border-bottom: 1px solid var(--border);
+    }
+
+    .toc-group + .toc-group {
+      margin-top: 1rem;
+      padding-top: 0.95rem;
+      border-top: 1px dashed var(--border);
     }
 
     .toc-title {
@@ -284,17 +294,17 @@
       text-transform: uppercase;
       letter-spacing: 0.08em;
       color: var(--text-muted);
-      margin: 0 0 0.65rem;
+      margin: 0 0 0.6rem;
     }
 
     .toc-list {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.45rem 0.75rem;
+      gap: 0.45rem 0.65rem;
       list-style: none;
       margin: 0;
       padding: 0;
-      font-size: 0.825rem;
+      font-size: 0.815rem;
     }
 
     .toc-list a {
@@ -317,6 +327,52 @@
       padding: 2rem;
     }
 
+    .part-banner {
+      scroll-margin-top: 4.75rem;
+      padding: 1.25rem 1.4rem;
+      margin-bottom: 2rem;
+      border-radius: 16px;
+      background:
+        radial-gradient(circle at top right, var(--accent-soft), transparent 65%),
+        var(--surface-subtle);
+      border: 1px solid var(--border-accent);
+    }
+
+    .part-banner.part-two {
+      margin-top: 2.5rem;
+    }
+
+    .part-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.3rem;
+    }
+
+    .part-title {
+      margin: 0 0 0.55rem;
+      font-size: 1.45rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+    }
+
+    .part-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem 1.25rem;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .part-meta strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
     .policy-section {
       scroll-margin-top: 4.75rem;
       padding-bottom: 2rem;
@@ -332,7 +388,7 @@
 
     h2 {
       margin: 0 0 1rem;
-      font-size: 1.3rem;
+      font-size: 1.25rem;
       font-weight: 700;
       letter-spacing: -0.015em;
       color: var(--text-primary);
@@ -410,6 +466,17 @@
       margin-bottom: 0;
     }
 
+    .legal-caps {
+      font-size: 0.92rem;
+      letter-spacing: 0.01em;
+      color: var(--text-primary);
+      font-weight: 500;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 0.95rem 1.1rem;
+    }
+
     .contact-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -451,7 +518,7 @@
         padding-right: 1.25rem;
       }
 
-      .highlights, .contact-grid {
+      .meta-grid, .highlights, .contact-grid {
         grid-template-columns: 1fr;
       }
 
@@ -491,7 +558,7 @@
           <span id="theme-icon" aria-hidden="true">🌙</span>
           <span class="btn-label" id="theme-label">Dark Mode</span>
         </button>
-        <button type="button" class="btn-ghost" onclick="window.print()" aria-label="Print privacy policy">
+        <button type="button" class="btn-ghost" onclick="window.print()" aria-label="Print privacy policy and EULA">
           <span aria-hidden="true">🖨️</span>
           <span class="btn-label">Print</span>
         </button>
@@ -506,259 +573,499 @@
   <main class="container">
     <article class="policy-card">
       <div class="hero">
-        <div class="eyebrow">Privacy Policy</div>
-        <h1>Privacy Policy for Documents Hive</h1>
+        <div class="eyebrow">DPDP Act, 2023 Compliant • Privacy Policy &amp; EULA</div>
+        <h1>Documents Hive (DocHive) — Privacy Policy &amp; End User License Agreement</h1>
 
-        <div class="meta-row">
-          <div class="meta-item"><strong>Effective Date:</strong> November 11, 2026</div>
-          <div class="meta-item"><strong>Last Updated:</strong> November 11, 2026</div>
+        <div class="meta-grid">
+          <div class="meta-item"><strong>Effective Date:</strong> December 7, 2026</div>
+          <div class="meta-item"><strong>Last Updated:</strong> December 7, 2026</div>
+          <div class="meta-item"><strong>App Name:</strong> Documents Hive (DocHive)</div>
+          <div class="meta-item"><strong>Data Fiduciary / Developer:</strong> Abhishek Verma ("Developer", "we", "our", or "us")</div>
+          <div class="meta-item">
+            <strong>Contact &amp; Grievance Email:</strong>
+            <a href="mailto:abhishekverma954936@gmail.com">abhishekverma954936@gmail.com</a>
+          </div>
+          <div class="meta-item">
+            <strong>Website:</strong>
+            <a href="https://abhishekjhatiwal.netlify.app/" target="_blank" rel="noopener noreferrer">https://abhishekjhatiwal.netlify.app/</a>
+          </div>
         </div>
 
         <div class="intro">
           <p>
-            Welcome to <strong>DocHive</strong> ("we", "our", or "us"). We are dedicated to protecting your privacy and ensuring your personal information is handled in a safe and responsible manner.
+            Welcome to <strong>Documents Hive</strong> ("DocHive" or the "App"). We are committed to protecting your privacy and handling your personal data transparently and lawfully, including in accordance with India's Digital Personal Data Protection Act, 2023 ("DPDP Act, 2023"), Google Play Developer Policies, and Apple App Store Guidelines.
           </p>
           <p>
-            This Privacy Policy explains how Documents Hive collects, uses, processes, and protects your information when you use our mobile application (the "App").
-          </p>
-          <p>
-            By downloading, installing, or using Documents Hive, you agree to the collection and use of information in accordance with this Privacy Policy. If you do not agree, please do not use the App.
+            By downloading, accessing, or using DocHive on Android or iOS, you acknowledge this Privacy Policy and, where required, provide your free, specific, informed, unconditional, and unambiguous consent to the processing of your personal data as described below.
           </p>
         </div>
 
         <div class="highlights">
           <div class="highlight-pill">
             <strong>Local-First Processing</strong>
-            <span>Documents, scans, PDFs, and edits stay on your device.</span>
+            <span>Documents, scans, OCR, AI summaries, and edits stay on your device.</span>
           </div>
           <div class="highlight-pill">
-            <strong>No Selling of Data</strong>
-            <span>Never sold, rented, or traded to brokers or advertisers.</span>
+            <strong>No Sale of Personal Data</strong>
+            <span>Never sold, rented, or traded. Zero third-party advertising SDKs.</span>
           </div>
           <div class="highlight-pill">
-            <strong>Zero Biometric Access</strong>
-            <span>App Lock verification is handled solely by Android OS.</span>
+            <strong>DPDP Act, 2023 Compliant</strong>
+            <span>Itemized disclosures, consent withdrawal, grievance &amp; 30-day erasure.</span>
           </div>
         </div>
       </div>
 
       <nav class="toc" aria-label="Table of contents">
-        <p class="toc-title">Quick Navigation</p>
-        <ul class="toc-list">
-          <li><a href="#section-1">1. Core Principles</a></li>
-          <li><a href="#section-2">2. Information We Collect</a></li>
-          <li><a href="#section-3">3. Permissions</a></li>
-          <li><a href="#section-4">4. How We Use Information</a></li>
-          <li><a href="#section-5">5. Third-Party Services</a></li>
-          <li><a href="#section-6">6. Storage &amp; Security</a></li>
-          <li><a href="#section-7">7. Account Deletion &amp; Rights</a></li>
-          <li><a href="#section-8">8. Children’s Privacy</a></li>
-          <li><a href="#section-9">9. Policy Changes</a></li>
-          <li><a href="#section-10">10. Contact Us</a></li>
-        </ul>
+        <div class="toc-group">
+          <p class="toc-title">Part 1: Privacy Policy</p>
+          <ul class="toc-list">
+            <li><a href="#pp-section-1">1. Core Privacy Principles</a></li>
+            <li><a href="#pp-section-2">2. Personal Data &amp; Purposes</a></li>
+            <li><a href="#pp-section-3">3. Permissions Used</a></li>
+            <li><a href="#pp-section-4">4. Third-Party Processors</a></li>
+            <li><a href="#pp-section-5">5. DPDP Act, 2023 Compliance</a></li>
+            <li><a href="#pp-section-6">6. Retention, Security &amp; Deletion</a></li>
+            <li><a href="#pp-section-7">7. Policy Changes</a></li>
+          </ul>
+        </div>
+        <div class="toc-group">
+          <p class="toc-title">Part 2: End User License Agreement (EULA)</p>
+          <ul class="toc-list">
+            <li><a href="#part-2-eula">EULA Overview</a></li>
+            <li><a href="#eula-section-1">1. Scope</a></li>
+            <li><a href="#eula-section-2">2. Grant of License</a></li>
+            <li><a href="#eula-section-3">3. Restrictions</a></li>
+            <li><a href="#eula-section-4">4. IP Ownership</a></li>
+            <li><a href="#eula-section-5">5. Feature Disclaimers</a></li>
+            <li><a href="#eula-section-6">6. Subscriptions</a></li>
+            <li><a href="#eula-section-7">7. Support</a></li>
+            <li><a href="#eula-section-8">8. Termination</a></li>
+            <li><a href="#eula-section-9">9. Warranties</a></li>
+            <li><a href="#eula-section-10">10. Liability</a></li>
+            <li><a href="#eula-section-11">11. Export &amp; iOS</a></li>
+            <li><a href="#eula-section-12">12. Governing Law</a></li>
+            <li><a href="#eula-section-13">13. Contact</a></li>
+          </ul>
+        </div>
       </nav>
 
       <div class="content">
-        <section id="section-1" class="policy-section">
-          <h2><span class="sec-num">1</span> Overview &amp; Core Privacy Principles</h2>
+        <div id="part-1-privacy" class="part-banner">
+          <span class="part-tag">Part 1</span>
+          <h2 class="part-title">Privacy Policy</h2>
+          <div class="part-meta">
+            <div><strong>Effective Date:</strong> December 7, 2026</div>
+            <div><strong>Last Updated:</strong> December 7, 2026</div>
+            <div><strong>Data Fiduciary:</strong> Abhishek Verma</div>
+          </div>
+        </div>
+
+        <section id="pp-section-1" class="policy-section">
+          <h2><span class="sec-num">1</span> Core Privacy Principles</h2>
           <ul>
             <li>
-              <strong>Local-First Processing:</strong> Documents Hive is designed with a privacy-first, local-first architecture. Your documents, scanned pages, PDFs, and edits are parsed, processed, converted, and stored <strong>locally on your device</strong>.
+              <strong>Local-First Document Processing:</strong> Your documents, PDFs, Office files, scanned images, annotations, and edits are opened, parsed, converted, compressed, and stored <strong>locally on your device</strong>.
             </li>
             <li>
-              <strong>No Selling of Personal Data:</strong> We do not sell, rent, or trade your personal information or documents to third parties, data brokers, or advertisers.
+              <strong>No Sale of Personal Data:</strong> We do not sell, rent, trade, or monetize your personal data or document contents to third parties, advertisers, or data brokers. No third-party advertising SDKs are integrated into DocHive.
             </li>
             <li>
-              <strong>Minimal Data Collection:</strong> We collect only the minimum data required to provide authentication, user profile management, and app functionality.
+              <strong>Data Minimization:</strong> We collect only the minimum personal data strictly necessary for account authentication, profile management, push notification delivery, and app support.
             </li>
           </ul>
         </section>
 
-        <section id="section-2" class="policy-section">
-          <h2><span class="sec-num">2</span> Information We Collect</h2>
+        <section id="pp-section-2" class="policy-section">
+          <h2><span class="sec-num">2</span> Itemized Description of Personal Data Collected &amp; Purposes</h2>
+          <p>
+            In accordance with Section 5 of the DPDP Act, 2023, below is an itemized breakdown of the personal data we process and the specific purpose for each:
+          </p>
 
-          <h3>A. Information You Provide Directly</h3>
+          <h3>A. Account &amp; Profile Data (Provided by You or via Sign-In)</h3>
           <ul>
             <li>
-              <strong>Account Information:</strong> When you register or sign in to DocHive (via email/password or Google Sign-In), we collect:
-              <ul>
-                <li>Your email address</li>
-                <li>Your full name / display name</li>
-                <li>Your unique account identifier (User ID)</li>
-              </ul>
+              <strong>Data Collected:</strong> Email address, full name / display name, unique User ID (UUID), and optional profile photo.
             </li>
             <li>
-              <strong>Profile Photo:</strong> If you choose to upload a profile picture, the image is stored securely on our cloud storage infrastructure to display across your profile.
+              <strong>Source:</strong> Provided directly during email/password registration or retrieved via Google Sign-In (with your authorization).
             </li>
             <li>
-              <strong>User Settings &amp; Preferences:</strong> Local preferences such as theme (Light/Dark/System Default), language preference, notification toggles, and App Lock settings.
+              <strong>Purpose:</strong> Creating and authenticating your account, maintaining active login sessions, personalizing your in-app profile, and responding to support or deletion requests.
             </li>
           </ul>
 
-          <h3>B. Files, Scanned Images, and Documents (Processed Locally)</h3>
+          <h3>B. Device &amp; Push Notification Data</h3>
           <ul>
             <li>
-              <strong>Document Files:</strong> When you view, create, edit, convert, merge, split, or compress files (PDF, Word DOCX/DOC, Excel XLSX/XLS, PowerPoint PPTX/PPT, CSV, and TXT), <strong>all processing occurs entirely on your device</strong>.
+              <strong>Data Collected:</strong> Random app-generated installation identifier (<code>device_id</code>), Firebase Cloud Messaging (<code>fcm_token</code>) / Apple Push Notification service (APNs) token, device platform (<code>android</code> or <code>ios</code>), app version, and in-app notification history (<code>type</code>, <code>title</code>, <code>body</code>, <code>route</code>, <code>document_id</code>, read status).
             </li>
             <li>
-              <strong>Scanned Images &amp; Camera Data:</strong> When using the Document Scanner or Scan-to-PDF tool:
-              <ul>
-                <li>Scanning is powered by Google Play services ML Kit Document Scanner and on-device machine learning.</li>
-                <li>Image processing (perspective cropping, color filters, grayscale, thresholding) runs locally.</li>
-                <li>We <strong>do NOT</strong> upload or transfer your documents, scanned images, or document contents to our servers.</li>
-              </ul>
+              <strong>Purpose:</strong> Delivering important account, security, and app notifications to your registered devices and tracking notification read state.
             </li>
           </ul>
 
-          <h3>C. Biometric Information (App Lock)</h3>
+          <h3>C. Files, Scanned Documents &amp; On-Device AI / OCR (Processed Locally — Not Uploaded)</h3>
           <ul>
             <li>
-              If you enable the "App Lock" feature, the App uses your device's native biometric authentication (fingerprint or face unlock) via standard Android system APIs.
+              <strong>Document Files:</strong> Viewing, creating, editing, merging, splitting, compressing, printing, or converting files (PDF, DOCX/DOC, XLSX/XLS, PPTX/PPT, CSV, TXT, RTF) happens <strong>entirely on your device</strong>.
+            </li>
+            <li>
+              <strong>Scanning &amp; OCR:</strong> Camera capture, edge/object detection, document scanning, and text extraction (OCR) use on-device Google ML Kit / platform vision APIs.
+            </li>
+            <li>
+              <strong>On-Device AI Summarization:</strong> Document summarization runs locally on your device using on-device extractive NLP and/or Google ML Kit GenAI (Gemini Nano / AICore where supported). Your document text is <strong>not</strong> uploaded to our servers for AI processing.
+            </li>
+            <li>
+              <strong>Digital Signature Verification:</strong> Cryptographic signature inspection (CMS/PKCS#7 verification and trust-anchor checks) is performed locally on your device.
             </li>
           </ul>
+
+          <h3>D. Biometric Authentication (App Lock)</h3>
           <div class="callout">
             <div class="callout-title">On-Device Biometric Verification</div>
             <p>
-              <strong>DocHive never has access to, collects, or stores your biometric data.</strong> The biometric verification is managed exclusively by your device operating system.
+              If you enable App Lock, DocHive invokes your operating system's native biometric framework (Android <code>BiometricPrompt</code> / iOS Face ID or Touch ID). <strong>DocHive never accesses, collects, transmits, or stores your biometric templates or raw biometric data.</strong>
             </p>
           </div>
+
+          <h3>E. Local Preferences &amp; App Metadata</h3>
+          <ul>
+            <li>
+              Theme mode, language preference, notification toggles, favorite/recent document references, template drafts, and local recycle bin items are stored locally on your device (SQLite/Room and DataStore/UserDefaults).
+            </li>
+          </ul>
         </section>
 
-        <section id="section-3" class="policy-section">
+        <section id="pp-section-3" class="policy-section">
           <h2><span class="sec-num">3</span> Permissions Used by the App</h2>
-          <p>DocHive requests only necessary permissions to deliver its functionality:</p>
+
+          <h3>Android Permissions</h3>
           <ul>
             <li>
-              <code>android.permission.INTERNET</code>: Required to communicate with cloud authentication servers (Supabase and Google Sign-In), sync profile data, upload profile photos, and open support/help resources.
+              <code>INTERNET</code>: Required for Supabase authentication, profile photo sync, and FCM push notification registration/delivery.
             </li>
             <li>
-              <strong>Storage / Storage Access Framework (SAF):</strong> We use Android's native system file picker (<code>ACTION_OPEN_DOCUMENT</code>) to allow you to select documents. We only access the specific files you explicitly choose to open or import.
+              <code>USE_BIOMETRIC</code>: Required only if you enable Biometric App Lock.
             </li>
             <li>
-              <strong>Camera / Scanner Interface:</strong> Used on-demand through Google Play services Document Scanner to capture physical documents. Images captured are converted locally to PDF.
+              <code>POST_NOTIFICATIONS</code> &amp; <code>VIBRATE</code>: Required (on Android 13+) to display push notifications if you opt in.
+            </li>
+            <li>
+              <strong>Storage Access Framework (<code>ACTION_OPEN_DOCUMENT</code>) / Document Picker:</strong> Grants temporary or persistable read access only to the specific files or folders you explicitly select.
+            </li>
+            <li>
+              <strong>Camera (via Google Play services ML Kit Document Scanner / CameraX):</strong> Used on-demand only when you scan physical documents.
+            </li>
+          </ul>
+
+          <h3>iOS Permissions</h3>
+          <ul>
+            <li>
+              <strong>Camera (<code>NSCameraUsageDescription</code>):</strong> Used on-demand to scan physical documents and capture pages.
+            </li>
+            <li>
+              <strong>Photo Library (<code>NSPhotoLibraryUsageDescription</code>):</strong> Used on-demand when you choose to import images or set a profile photo.
+            </li>
+            <li>
+              <strong>Face ID (<code>NSFaceIDUsageDescription</code>):</strong> Used only if you enable App Lock.
+            </li>
+            <li>
+              <strong>Push Notifications (<code>remote-notification</code>):</strong> Used only if you grant notification permission.
             </li>
           </ul>
         </section>
 
-        <section id="section-4" class="policy-section">
-          <h2><span class="sec-num">4</span> How We Use Your Information</h2>
-          <p>We use the collected information solely for the following purposes:</p>
+        <section id="pp-section-4" class="policy-section">
+          <h2><span class="sec-num">4</span> Third-Party Service Providers (Data Processors)</h2>
+          <p>We engage trusted third-party processors strictly to deliver core infrastructure:</p>
           <ol>
             <li>
-              <strong>Authentication &amp; Session Management:</strong> To create and maintain your account, authenticate sign-ins, and restore active sessions.
+              <strong>Supabase (Backend-as-a-Service):</strong> Used for user authentication (Auth), relational storage of registered device tokens and notification records (PostgreSQL with Row-Level Security), and profile image hosting (<code>Profile_Image</code> Storage bucket).
+              <ul>
+                <li>
+                  Privacy Policy:
+                  <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">https://supabase.com/privacy</a>
+                </li>
+              </ul>
             </li>
             <li>
-              <strong>Profile Personalization:</strong> To display your name, email, and avatar in the App.
+              <strong>Google LLC (Google Identity Services, ML Kit, &amp; Firebase Cloud Messaging):</strong> Used for Google Sign-In authentication, on-device ML Kit scanning/OCR/summarization, and push notification delivery via FCM.
+              <ul>
+                <li>
+                  Privacy Policy:
+                  <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+                </li>
+              </ul>
             </li>
             <li>
-              <strong>App Functionality:</strong> To organize your favorite files, maintain a recents history, manage draft templates, and support local recycle bin recovery.
-            </li>
-            <li>
-              <strong>Customer Support:</strong> To respond to your questions or support inquiries when you contact us.
+              <strong>Apple Inc. (APNs &amp; Face ID):</strong> Used on iOS devices for push notification delivery and local biometric authentication.
+              <ul>
+                <li>
+                  Privacy Policy:
+                  <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">https://www.apple.com/legal/privacy/</a>
+                </li>
+              </ul>
             </li>
           </ol>
         </section>
 
-        <section id="section-5" class="policy-section">
-          <h2><span class="sec-num">5</span> Third-Party Service Providers</h2>
+        <section id="pp-section-5" class="policy-section">
+          <h2><span class="sec-num">5</span> Compliance with India's Digital Personal Data Protection Act, 2023 (DPDP Act, 2023)</h2>
           <p>
-            To operate certain features, we integrate trusted third-party services that may process information under strict data protection terms:
+            If you are located in India, the following provisions apply specifically to your personal data under the DPDP Act, 2023 and applicable rules:
           </p>
+
+          <h3>A. Consent &amp; Withdrawal of Consent (Section 6)</h3>
+          <ul>
+            <li>
+              We process your personal data (account credentials, profile photo, and push notification tokens) based on your explicit consent when you create an account, sign in, upload a photo, or enable notifications.
+            </li>
+            <li>
+              You have the right to withdraw your consent at any time, with ease comparable to how consent was given:
+              <ul>
+                <li>Disable notifications anytime in your device settings or in-app Notification Preferences.</li>
+                <li>Revoke folder permissions or clear local data from in-app Settings or your device's App Info.</li>
+                <li>Withdraw full consent for cloud data processing by deleting your account (see Section 6 below).</li>
+              </ul>
+            </li>
+            <li>
+              <strong>Consequences of Withdrawal:</strong> Withdrawal does not affect the lawfulness of processing performed prior to withdrawal. If you withdraw consent and delete your account, cloud-based features (account sync, profile photo, push notifications) will no longer be available, though local document viewing/tools remain unaffected unless you uninstall the App.
+            </li>
+          </ul>
+
+          <h3>B. Your Rights as a Data Principal (Sections 11–14)</h3>
+          <p>Subject to applicable law, you have the right to:</p>
           <ol>
             <li>
-              <strong>Google Identity Services &amp; Google Play Services:</strong>
-              <ul>
-                <li>Used for Google Sign-In authentication and on-device document scanning (ML Kit).</li>
-                <li>
-                  Privacy Policy:
-                  <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">
-                    https://policies.google.com/privacy
-                  </a>
-                </li>
-              </ul>
+              <strong>Right to Access Information (Section 11):</strong> Request a summary of your personal data being processed by us, the processing activities undertaken, and the identities of processors with whom data has been shared.
             </li>
             <li>
-              <strong>Supabase (Backend as a Service):</strong>
-              <ul>
-                <li>Used for user authentication (Auth) and storing user profile photos (Storage).</li>
-                <li>
-                  Privacy Policy:
-                  <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">
-                    https://supabase.com/privacy
-                  </a>
-                </li>
-              </ul>
+              <strong>Right to Correction, Completion, Updating &amp; Erasure (Section 12):</strong> Update your display name/profile photo directly inside the App, or request correction or complete erasure of your personal data from our servers.
+            </li>
+            <li>
+              <strong>Right of Grievance Redressal (Section 13):</strong> You have the right to readily available means of grievance redressal regarding any act or omission by us in relation to your personal data.
+            </li>
+            <li>
+              <strong>Right to Nominate (Section 14):</strong> You may nominate another individual who shall, in the event of your death or incapacity (unsoundness of mind or infirmity of body), exercise your rights as a Data Principal on your behalf by contacting our Grievance Officer.
             </li>
           </ol>
-        </section>
 
-        <section id="section-6" class="policy-section">
-          <h2><span class="sec-num">6</span> Data Storage, Security, and Retention</h2>
+          <h3>C. Grievance Officer / Contact Person</h3>
+          <p>
+            For any privacy questions, data access/erasure requests, consent withdrawal, nominations, or grievances under the DPDP Act, 2023:
+          </p>
+          <div class="callout">
+            <div class="callout-title">Grievance Redressal Contact</div>
+            <ul>
+              <li><strong>Grievance Contact:</strong> Abhishek Verma (Developer &amp; Data Fiduciary)</li>
+              <li>
+                <strong>Email:</strong>
+                <a href="mailto:abhishekverma954936@gmail.com?subject=%5BDPDP%20Grievance%20%2F%20Data%20Request%5D%20%E2%80%94%20DocHive">abhishekverma954936@gmail.com</a>
+              </li>
+              <li><strong>Subject Line:</strong> <code>[DPDP Grievance / Data Request] — DocHive</code></li>
+              <li>
+                <strong>Response Timeline:</strong> We will acknowledge and resolve grievances promptly and within the timelines prescribed under the DPDP Act, 2023 and its Rules (and in all cases within 30 days). If you are unsatisfied with our resolution, you have the right to escalate a complaint to the Data Protection Board of India once operational.
+              </li>
+            </ul>
+          </div>
+
+          <h3>D. Children's Personal Data (Section 9)</h3>
           <ul>
             <li>
-              <strong>Data Security:</strong> All network communications between DocHive and our backend services are encrypted in transit using industry-standard Transport Layer Security (TLS/HTTPS).
+              Under the DPDP Act, 2023, a child is any individual under 18 years of age (and under 13 / 16 in certain international jurisdictions such as the US/EEA).
             </li>
             <li>
-              <strong>Local Storage:</strong> Your document library metadata, favorites, and settings are saved securely on your device using Android app-isolated storage (SQLite/Room and Jetpack DataStore).
+              DocHive is not directed at children, and we do not knowingly collect personal data from children under 18 without verifiable consent from a parent or lawful guardian.
             </li>
             <li>
-              <strong>Data Retention:</strong>
-              <ul>
-                <li>Account and profile data are retained as long as your account remains active.</li>
-                <li>Local documents remain on your device until you remove them or uninstall the App.</li>
-              </ul>
+              We do not undertake tracking, behavioral monitoring, or targeted advertising directed at children.
+            </li>
+            <li>
+              If we become aware that a child has provided personal data without verifiable parental/guardian consent, we will promptly delete such account and data.
+            </li>
+          </ul>
+
+          <h3>E. Cross-Border Data Transfers (Section 16)</h3>
+          <p>
+            Your account and notification metadata stored via Supabase and Firebase/Google may be processed on servers located outside India. Such transfers are conducted in compliance with Section 16 of the DPDP Act, 2023 and are not made to any country or territory restricted by the Central Government of India.
+          </p>
+        </section>
+
+        <section id="pp-section-6" class="policy-section">
+          <h2><span class="sec-num">6</span> Data Retention, Security &amp; Account Deletion</h2>
+          <ul>
+            <li>
+              <strong>Security Safeguards:</strong> All network traffic uses TLS/HTTPS encryption. Backend database tables use PostgreSQL Row-Level Security (RLS) so users can only access their own records. Local documents and temporary decrypted files use app-isolated storage with owner-only file permissions.
+            </li>
+            <li>
+              <strong>Retention:</strong> Account and device token data are retained only as long as your account remains active or as necessary to provide the service, after which they are erased upon account deletion or prolonged inactivity, unless retention is required by applicable law.
+            </li>
+            <li>
+              <strong>How to Delete Your Account &amp; Data:</strong>
+              <ol type="i">
+                <li>
+                  Email
+                  <a href="mailto:abhishekverma954936@gmail.com?subject=Request%20Account%20Deletion%20%E2%80%94%20DocHive"><strong>abhishekverma954936@gmail.com</strong></a>
+                  with the subject line <code>"Request Account Deletion — DocHive"</code> from your registered email address (or specify your registered email/User ID).
+                </li>
+                <li>
+                  Upon verification, we will permanently delete your Supabase Auth account, profile photo from storage, device registrations (<code>user_devices</code>), and notification records (<code>notifications</code>) within 30 days (and sooner where feasible).
+                </li>
+                <li>
+                  <strong>Local Data Removal:</strong> Uninstalling DocHive or clearing storage in device Settings permanently deletes local Room database metadata, preferences, drafts, and locally stored app files.
+                </li>
+              </ol>
             </li>
           </ul>
         </section>
 
-        <section id="section-7" class="policy-section">
-          <h2><span class="sec-num">7</span> Account Deletion and User Data Rights</h2>
-          <p>In compliance with Google Play Developer Policies and global privacy regulations:</p>
+        <section id="pp-section-7" class="policy-section">
+          <h2><span class="sec-num">7</span> Changes to This Privacy Policy</h2>
+          <p>
+            We may update this Privacy Policy from time to time to reflect changes in legal requirements or App features. Material changes will be reflected by updating the "Last Updated" date on this page. Continued use of the App after changes take effect constitutes acceptance of the updated policy.
+          </p>
+        </section>
+
+        <div id="part-2-eula" class="part-banner part-two">
+          <span class="part-tag">Part 2</span>
+          <h2 class="part-title">End User License Agreement (EULA)</h2>
+          <div class="part-meta">
+            <div><strong>Effective Date:</strong> December 7, 2026</div>
+            <div><strong>Licensor:</strong> Abhishek Verma ("Developer", "we", "our", or "us")</div>
+            <div><strong>Licensed Application:</strong> Documents Hive ("DocHive" or the "App")</div>
+          </div>
+        </div>
+
+        <div class="callout">
+          <div class="callout-title">Please Read Carefully</div>
+          <p>
+            PLEASE READ THIS END USER LICENSE AGREEMENT ("EULA") CAREFULLY BEFORE DOWNLOADING, INSTALLING, OR USING DOCHIVE. BY INSTALLING OR USING THE APP, YOU AGREE TO BE BOUND BY THIS EULA. IF YOU DO NOT AGREE, DO NOT INSTALL OR USE THE APP.
+          </p>
+        </div>
+
+        <section id="eula-section-1" class="policy-section">
+          <h2><span class="sec-num">1</span> Acknowledgement &amp; Platform Scope</h2>
+          <p>
+            This EULA is concluded strictly between you ("End User" or "you") and the Licensor, not with Google LLC or Apple Inc. ("App Store Providers"). The Licensor, and not Google LLC or Apple Inc., is solely responsible for DocHive and its content. Your use of DocHive must also comply with the applicable Google Play Terms of Service or Apple Media Services Terms and Conditions.
+          </p>
+        </section>
+
+        <section id="eula-section-2" class="policy-section">
+          <h2><span class="sec-num">2</span> Grant of License</h2>
+          <p>
+            Subject to your compliance with this EULA, the Licensor grants you a limited, non-exclusive, non-transferable, non-sublicensable, revocable license to download, install, and use DocHive on compatible Android or iOS devices that you own or control, solely for your personal or internal business productivity purposes.
+          </p>
+        </section>
+
+        <section id="eula-section-3" class="policy-section">
+          <h2><span class="sec-num">3</span> License Restrictions</h2>
+          <p>You agree that you shall <strong>NOT</strong>:</p>
           <ul>
             <li>
-              <strong>Account Deletion:</strong> You have the right to request the deletion of your account and all associated personal data (such as email, name, and profile photo).
+              Copy, modify, adapt, translate, reverse engineer, decompile, disassemble, or attempt to derive the source code of DocHive, except to the extent expressly permitted by applicable law;
             </li>
             <li>
-              <strong>How to Request Deletion:</strong>
-              <ul>
-                <li>
-                  You can request account deletion by emailing us at
-                  <a href="mailto:support@dochive.app?subject=Request%20Account%20Deletion"><strong>support@dochive.app</strong></a>
-                  (or via our support portal:
-                  <a href="https://dochive.app/support" target="_blank" rel="noopener noreferrer">https://dochive.app/support</a>)
-                  with the subject line "Request Account Deletion".
-                </li>
-                <li>
-                  Upon receiving your verified request, we will permanently delete your account and associated cloud data from our authentication and storage servers within 30 days.
-                </li>
-              </ul>
+              Rent, lease, lend, sell, redistribute, sublicense, or commercially host DocHive as a standalone software service;
             </li>
             <li>
-              <strong>Local Data Removal:</strong> You can clear local app data at any time by navigating to your device's <strong>Settings &gt; Apps &gt; DocHive &gt; Storage &gt; Clear Data</strong>, or by using the in-app "Log Out" option which clears your local session and preferences.
+              Bypass, disable, or circumvent any security mechanism, App Lock, document encryption/permission check, or license restriction in the App;
+            </li>
+            <li>
+              Use DocHive to process, distribute, or forge unlawful, infringing, fraudulent, or malicious documents.
             </li>
           </ul>
         </section>
 
-        <section id="section-8" class="policy-section">
-          <h2><span class="sec-num">8</span> Children’s Privacy</h2>
+        <section id="eula-section-4" class="policy-section">
+          <h2><span class="sec-num">4</span> Ownership &amp; Intellectual Property</h2>
+          <ul>
+            <li>
+              <strong>App IP:</strong> All rights, title, and interest in and to DocHive—including its software code, UI/UX design, icons, branding, and built-in document templates—remain the exclusive property of the Licensor and its licensors.
+            </li>
+            <li>
+              <strong>Your Documents:</strong> You retain 100% ownership and all intellectual property rights in the documents, files, scans, annotations, and content you open, create, edit, or export using DocHive.
+            </li>
+          </ul>
+        </section>
+
+        <section id="eula-section-5" class="policy-section">
+          <h2><span class="sec-num">5</span> Feature-Specific Disclaimers (Important)</h2>
+          <ul>
+            <li>
+              <strong>Digital Signature Verification &amp; PDF Security:</strong> DocHive provides local cryptographic signature inspection and PDF password/permission tools for informational and utility purposes only. Verification badges or reports do not constitute legal advice, notarization, or certification by a licensed Certifying Authority under India's Information Technology Act, 2000 or similar laws.
+            </li>
+            <li>
+              <strong>AI Summarization &amp; OCR:</strong> On-device AI summarization and optical character recognition (OCR) are automated tools that may occasionally produce incomplete or inaccurate outputs. You are solely responsible for reviewing and verifying summaries or extracted text before relying on them for legal, financial, medical, or business decisions.
+            </li>
+            <li>
+              <strong>Local-First Storage Responsibility:</strong> Because DocHive stores documents, drafts, and recycle bin items locally on your device, uninstalling the App, clearing app storage, or device failure may permanently delete local files. You are responsible for maintaining independent backups of important documents.
+            </li>
+          </ul>
+        </section>
+
+        <section id="eula-section-6" class="policy-section">
+          <h2><span class="sec-num">6</span> Subscriptions &amp; Paid Features (If Applicable)</h2>
           <p>
-            DocHive does not knowingly collect or solicit personal identifiable information from children under the age of 13 (or under 16 in the European Economic Area). If we learn that we have inadvertently collected personal data from a child under the relevant age, we will immediately delete that information from our servers.
+            Certain features or plans (e.g., Pro / Premium plans, if offered) may require a paid subscription processed via Google Play Billing or Apple In-App Purchase. Pricing, billing cycles, auto-renewal, and cancellation are governed by the respective App Store's billing terms and can be managed in your Google Play or Apple Account settings.
           </p>
         </section>
 
-        <section id="section-9" class="policy-section">
-          <h2><span class="sec-num">9</span> Changes to This Privacy Policy</h2>
+        <section id="eula-section-7" class="policy-section">
+          <h2><span class="sec-num">7</span> Maintenance, Support &amp; Third-Party Services</h2>
           <p>
-            We may update this Privacy Policy from time to time. Any changes will be posted within this document with an updated "Last Updated" date. We encourage you to review this Privacy Policy periodically.
+            The Licensor is solely responsible for providing any maintenance and support for DocHive (contact: <a href="mailto:abhishekverma954936@gmail.com">abhishekverma954936@gmail.com</a>). Neither Google LLC nor Apple Inc. has any obligation to furnish maintenance or support services. Certain features rely on third-party frameworks (such as Google Play services / ML Kit, Supabase, and Firebase); availability of those features is subject to those providers' terms and device compatibility.
           </p>
         </section>
 
-        <section id="section-10" class="policy-section">
-          <h2><span class="sec-num">10</span> Contact Us</h2>
+        <section id="eula-section-8" class="policy-section">
+          <h2><span class="sec-num">8</span> Termination</h2>
           <p>
-            If you have questions, concerns, or requests regarding this Privacy Policy or your personal data, please contact us at:
+            This EULA is effective until terminated. Your rights under this EULA terminate automatically without notice if you fail to comply with any term herein. You may terminate this EULA at any time by uninstalling DocHive and deleting your account. Upon termination, all licenses granted to you cease immediately.
           </p>
+        </section>
+
+        <section id="eula-section-9" class="policy-section">
+          <h2><span class="sec-num">9</span> Disclaimer of Warranties</h2>
+          <p class="legal-caps">
+            TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, DOCHIVE IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, ACCURACY, AND NON-INFRINGEMENT.
+          </p>
+        </section>
+
+        <section id="eula-section-10" class="policy-section">
+          <h2><span class="sec-num">10</span> Limitation of Liability</h2>
+          <p class="legal-caps">
+            TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, OR ANY LOSS OF DATA, DOCUMENTS, PROFITS, OR BUSINESS INTERRUPTION ARISING OUT OF OR RELATED TO YOUR USE OR INABILITY TO USE DOCHIVE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. IN ANY CASE, THE LICENSOR'S TOTAL AGGREGATE LIABILITY SHALL NOT EXCEED THE AMOUNT ACTUALLY PAID BY YOU FOR THE APP IN THE TWELVE (12) MONTHS PRECEDING THE CLAIM (OR INR 500 / USD 5 IF FREE).
+          </p>
+        </section>
+
+        <section id="eula-section-11" class="policy-section">
+          <h2><span class="sec-num">11</span> Export Compliance &amp; Third-Party Beneficiary (iOS)</h2>
+          <ul>
+            <li>
+              You represent that you are not located in a jurisdiction subject to applicable government embargoes or listed on any prohibited/restricted party list.
+            </li>
+            <li>
+              <strong>For iOS users:</strong> You and the Licensor acknowledge and agree that Apple Inc. and Apple's subsidiaries are third-party beneficiaries of this EULA, and upon your acceptance of this EULA, Apple will have the right (and will be deemed to have accepted the right) to enforce this EULA against you as a third-party beneficiary thereof.
+            </li>
+          </ul>
+        </section>
+
+        <section id="eula-section-12" class="policy-section">
+          <h2><span class="sec-num">12</span> Governing Law &amp; Dispute Resolution</h2>
+          <p>
+            This EULA and any disputes arising out of or relating to DocHive shall be governed by and construed in accordance with the laws of India, without regard to conflict-of-law principles. Subject to mandatory consumer protection laws in your jurisdiction, the courts at <strong>Jaipur, Rajasthan, India</strong> shall have exclusive jurisdiction.
+          </p>
+        </section>
+
+        <section id="eula-section-13" class="policy-section">
+          <h2><span class="sec-num">13</span> Contact Information</h2>
+          <p>For questions, complaints, or legal notices regarding this EULA:</p>
           <div class="contact-grid">
+            <div class="contact-card">
+              <div class="contact-label">Developer</div>
+              <div class="contact-value"><strong>Abhishek Verma</strong></div>
+            </div>
             <div class="contact-card">
               <div class="contact-label">Email</div>
               <div class="contact-value">
@@ -770,14 +1077,6 @@
               <div class="contact-value">
                 <a href="https://abhishekjhatiwal.netlify.app/" target="_blank" rel="noopener noreferrer">
                   https://abhishekjhatiwal.netlify.app/
-                </a>
-              </div>
-            </div>
-            <div class="contact-card">
-              <div class="contact-label">Support Page</div>
-              <div class="contact-value">
-                <a href="https://abhishekjhatiwal.netlify.app/support" target="_blank" rel="noopener noreferrer">
-                  https://abhishekjhatiwal.netlify.app/support
                 </a>
               </div>
             </div>
