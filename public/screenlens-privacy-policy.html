@@ -23,8 +23,8 @@
         <h3 class="text-lg font-medium mt-6 mb-2 text-gray-900">A. Screen Data (Media Projection API)</h3>
         <p class="mb-3 text-gray-700">To provide translation services, the App uses the Media Projection API to capture content currently displayed on your screen.</p>
         <ul class="list-disc pl-6 mb-6 text-gray-700 space-y-2">
-            <li><strong class="text-gray-900">Usage:</strong> This capture only occurs when you explicitly initiate the translation feature (e.g., tapping the "Capture" button).</li>
-            <li><strong class="text-gray-900">Storage:</strong> Captured images are processed in real-time in volatile memory and are not saved permanently on your device or our servers.</li>
+            <li><strong class="text-gray-900">Usage:</strong> Capture starts only after you explicitly initiate a translation session and grant Android system screen-capture consent. It supports both on-demand region translation and optional user-enabled Live Screen Translation, with a persistent notification and a Stop Capture button visible whenever active.</li>
+            <li><strong class="text-gray-900">Storage:</strong> Captured frames are processed in real time in volatile memory strictly for OCR and translation. Screen video/images are never recorded, saved, or uploaded.</li>
         </ul>
 
         <h3 class="text-lg font-medium mt-6 mb-2 text-gray-900">B. Accessibility API Usage (Prominent Disclosure)</h3>
