@@ -117,7 +117,7 @@ function PortfolioApp() {
     triggerToast('Preparing your CV download...');
     setTimeout(() => {
       window.open(
-        'https://drive.google.com/file/d/15MTtHyK18dBZcrcLGZpUNk1r4ttiRZhI/view?usp=sharing',
+        'https://docs.google.com/document/d/1R1o_c_sYTxv6bpzTjH0GDmK54aekq1go/edit?usp=sharing&ouid=117176120586817845618&rtpof=true&sd=true',
         '_blank'
       );
       confetti({ particleCount: 80, spread: 80 });
