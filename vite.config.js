@@ -6,6 +6,7 @@ const CLEAN_POLICY_REWRITES = {
   '/documents-hive-privacy-policy': '/dochive-privacy-policy.html',
   '/documents-hive-privacy-policy.html': '/dochive-privacy-policy.html',
   '/screenlens-privacy-policy': '/screenlens-privacy-policy.html',
+  '/screenlens-terms': '/screenlens-terms.html',
 }
 
 function attachPolicyRewrite(middlewares) {

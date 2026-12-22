@@ -1,108 +1,306 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - ScreenLens Translator</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <style>
-        body { font-family: 'Inter', sans-serif; }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — ScreenLens Translator</title>
+  <style>
+    :root {
+      --bg: #f8f6ff;
+      --surface: #ffffff;
+      --text: #1c1629;
+      --muted: #5a526e;
+      --accent: #6d28d9;
+      --accent-soft: #ede9fe;
+      --border: #e5dff5;
+      --warn-bg: #fff7ed;
+      --warn-border: #fdba74;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #110d1b;
+        --surface: #1b1529;
+        --text: #f3effc;
+        --muted: #b6add1;
+        --accent: #a78bfa;
+        --accent-soft: #2c2146;
+        --border: #332752;
+        --warn-bg: #2a1d12;
+        --warn-border: #9a3412;
+      }
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.85rem;
+      line-height: 1.25;
+    }
+
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    main {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+
+    h2 {
+      margin: 28px 0 10px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 1.25rem;
+      color: var(--accent);
+    }
+
+    h2:first-of-type {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: none;
+    }
+
+    h3 {
+      margin: 18px 0 6px;
+      font-size: 1.02rem;
+    }
+
+    p { margin: 0 0 12px; }
+
+    ul {
+      margin: 6px 0 14px;
+      padding-left: 22px;
+    }
+
+    li { margin-bottom: 6px; }
+
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .callout {
+      background: var(--warn-bg);
+      border-left: 4px solid var(--warn-border);
+      border-radius: 8px;
+      padding: 12px 16px;
+      margin: 14px 0;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 24px;
+    }
+  </style>
 </head>
-<body class="bg-gray-50 text-gray-800 antialiased p-6 md:p-12">
-    <div class="max-w-4xl mx-auto bg-white p-8 md:p-12 rounded-xl shadow-sm border border-gray-100">
-        <h1 class="text-3xl md:text-4xl font-bold mb-6 text-gray-900">Privacy Policy for ScreenLens Translator</h1>
-        
-        <p class="mb-8 text-gray-600 leading-relaxed">This Privacy Policy explains how we collect, use, disclose, and protect your personal information when you use our services. We are committed to protecting your privacy and ensuring that your personal information is handled in a safe and responsible manner.</p>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">ScreenLens Translator &bull; screenlens.translate</span>
+      <h1>Privacy Policy</h1>
+      <p class="meta"><strong>Effective Date / Last Updated:</strong> December 22, 2026</p>
+    </header>
 
-        <h2 class="text-2xl font-semibold mt-8 mb-4 text-gray-800 border-b pb-2">1. Information We Collect and How We Use It</h2>
-        
-        <h3 class="text-lg font-medium mt-6 mb-2 text-gray-900">A. Screen Data (Media Projection API)</h3>
-        <p class="mb-3 text-gray-700">To provide translation services, the App uses the Media Projection API to capture content currently displayed on your screen.</p>
-        <ul class="list-disc pl-6 mb-6 text-gray-700 space-y-2">
-            <li><strong class="text-gray-900">Usage:</strong> Capture starts only after you explicitly initiate a translation session and grant Android system screen-capture consent. It supports both on-demand region translation and optional user-enabled Live Screen Translation, with a persistent notification and a Stop Capture button visible whenever active.</li>
-            <li><strong class="text-gray-900">Storage:</strong> Captured frames are processed in real time in volatile memory strictly for OCR and translation. Screen video/images are never recorded, saved, or uploaded.</li>
-        </ul>
+    <main>
+      <p>
+        This Privacy Policy explains how <strong>ScreenLens Translator</strong> (&ldquo;the App&rdquo;,
+        package name <code>screenlens.translate</code>) handles information when you use our Android application.
+        We are committed to protecting your privacy and keeping screen content and translation activity private.
+      </p>
 
-        <h3 class="text-lg font-medium mt-6 mb-2 text-gray-900">B. Accessibility API Usage (Prominent Disclosure)</h3>
-        <p class="mb-3 text-gray-700">The App uses the Accessibility API (GlobalScrollService) to detect user scrolling.</p>
-        <ul class="list-disc pl-6 mb-6 text-gray-700 space-y-2">
-            <li><strong class="text-gray-900">Purpose:</strong> We use this to detect when you are scrolling to ensure the screen is stable before capturing an image. This prevents blurry or failed translations during movement.</li>
-            <li><strong class="text-gray-900">Data Collection:</strong> We do not collect, store, or share any text, personal information, or user interactions through this service. It is used solely to optimize the timing of screen captures.</li>
-            <li><strong class="text-gray-900">Consent:</strong> Use of this service is optional but recommended for a better experience. You can enable or disable it in your device's Accessibility settings.</li>
-        </ul>
+      <h2>1. Screen Content, OCR, and Local Processing</h2>
 
-        <h3 class="text-lg font-medium mt-6 mb-2 text-gray-900">C. Text Data (OCR)</h3>
-        <p class="mb-3 text-gray-700">The App extracts text from captured screen images using Optical Character Recognition (OCR).</p>
-        <ul class="list-disc pl-6 mb-8 text-gray-700 space-y-2">
-            <li><strong class="text-gray-900">Processing:</strong> Most processing is performed locally on your device using Google ML Kit.</li>
-        </ul>
+      <h3>A. Media Projection API (Screen Capture)</h3>
+      <p>To translate text visible on your screen, the App uses Android&rsquo;s Media Projection API.</p>
+      <ul>
+        <li><strong>User Control:</strong> Capture starts only after you explicitly start a translation session and approve the Android system screen-capture dialog. A persistent foreground notification with a Stop control remains visible while capture is active.</li>
+        <li><strong>No Recording or Uploading:</strong> Captured frames are processed in real time in volatile memory strictly for optical character recognition (OCR) and translation. Screen video and screenshots are never recorded, saved to disk, or uploaded to our servers.</li>
+      </ul>
 
-        <div class="bg-blue-50 border-l-4 border-blue-500 p-5 mb-8 rounded-r-lg">
-            <h3 class="text-xl font-semibold text-blue-900 mb-3">Accessibility API Usage Disclosure</h3>
-            <p class="mb-3 text-blue-800">ScreenLens Translator uses the Accessibility API (GlobalScrollService) to detect when you are scrolling on your screen.</p>
-            <ul class="list-disc pl-6 text-blue-800 space-y-2">
-                <li><strong>Purpose:</strong> We use this information strictly to optimize the translation process. By detecting movement, the App can pause screen capture during scrolling, ensuring that the images processed for translation are stable and clear.</li>
-                <li><strong>No Data Collection:</strong> We do not collect, store, or share any personal data, text, or screen content through the Accessibility API. This service is used solely for the technical optimization of the screen capture feature and does not access your private information.</li>
-            </ul>
-        </div>
+      <h3>B. AccessibilityService API (Prominent Disclosure)</h3>
+      <div class="callout">
+        <p style="margin: 0;">
+          ScreenLens Translator uses the Android AccessibilityService API (<code>GlobalScrollService</code>)
+          solely to detect screen scrolling so it can pause screen capture while the screen is moving and resume
+          once the image is stable.
+        </p>
+      </div>
+      <ul>
+        <li><strong>No Data Collection:</strong> We do <strong>not</strong> collect, store, read, transmit, or share any personal data, typed text, screen content, or user interactions through the AccessibilityService API.</li>
+        <li><strong>Optional Use:</strong> Enabling this service is optional and can be turned off at any time in your device&rsquo;s Accessibility settings.</li>
+      </ul>
 
-        <h2 class="text-2xl font-semibold mt-8 mb-4 text-gray-800 border-b pb-2">2. How We Use Your Information</h2>
-        <p class="mb-3 text-gray-700">We use the information we collect for the following purposes:</p>
-        <ul class="list-disc pl-6 mb-8 text-gray-700 space-y-2">
-            <li>To provide, maintain, and improve our services.</li>
-            <li>To communicate with you, including responding to inquiries, sending updates, and providing support.</li>
-            <li>To personalize your experience and provide tailored content or recommendations.</li>
-            <li>To analyze usage patterns and improve service functionality and performance.</li>
-            <li>To comply with legal obligations and protect our rights and property.</li>
-            <li>We do not sell, rent, or share your personal information with third parties.</li>
-            <li><strong class="text-gray-900">Google ML Kit:</strong> Used for text recognition and translation. Data processed by ML Kit is handled according to Google's standard API terms.</li>
-        </ul>
+      <h3>C. Text Recognition and Translation (Google ML Kit)</h3>
+      <ul>
+        <li><strong>On-Device Processing:</strong> OCR (Latin, Chinese, Japanese, Korean, and Devanagari scripts), language identification, and translation are performed locally on your device using Google ML Kit.</li>
+        <li><strong>Model Downloads:</strong> When you choose a new language pack, the App connects to Google&rsquo;s servers to download the required offline translation model. Google ML Kit is governed by Google&rsquo;s API terms and privacy policy.</li>
+      </ul>
 
-        <h2 class="text-2xl font-semibold mt-8 mb-4 text-gray-800 border-b pb-2">3. Disclosure of Information</h2>
-        <p class="mb-3 text-gray-700">We may share your information in the following circumstances:</p>
-        <ul class="list-disc pl-6 mb-8 text-gray-700 space-y-2">
-            <li><strong class="text-gray-900">Service Providers:</strong> With vendors and service providers who perform services on our behalf, subject to confidentiality agreements.</li>
-            <li><strong class="text-gray-900">Business Transfers:</strong> In connection with a merger, acquisition, reorganization, or sale of assets, where personal information may be transferred as part of the transaction.</li>
-            <li><strong class="text-gray-900">Legal Requirements:</strong> When required by law, regulation, legal process, or governmental request, or to protect our rights, property, or safety, or that of our users.</li>
-            <li><strong class="text-gray-900">With Your Consent:</strong> When you provide consent for us to share your information for specific purposes.</li>
-        </ul>
+      <h3>D. Display Over Other Apps &amp; Notifications</h3>
+      <p>
+        The App requests overlay permission (<code>SYSTEM_ALERT_WINDOW</code>) to display the floating translation bubble
+        and translated results above other apps, and notification permission (<code>POST_NOTIFICATIONS</code>) to show
+        the active foreground capture notification. No personal data is collected through these features.
+      </p>
 
-        <h2 class="text-2xl font-semibold mt-8 mb-4 text-gray-800 border-b pb-2">4. Data Security</h2>
-        <p class="mb-8 text-gray-700 leading-relaxed">We implement reasonable physical, technical, and administrative safeguards designed to protect personal information from unauthorized access, disclosure, alteration, and destruction. However, no method of transmission or storage is completely secure. We cannot guarantee absolute security.</p>
+      <h2>2. Local Data Storage</h2>
+      <p>The App stores the following information strictly on your device:</p>
+      <ul>
+        <li><strong>Translation History:</strong> Saved translations stored in a local Room database on your device.</li>
+        <li><strong>App Settings:</strong> Language selections, pinned languages, and display preferences stored in local SharedPreferences.</li>
+        <li><strong>Subscription Status Cache:</strong> A local snapshot of your verified subscription entitlement status stored in Android DataStore (<code>screenlens_entitlement</code>) for offline reliability. This cache is excluded from Android Auto Backup and device-to-device transfers.</li>
+      </ul>
+      <p>
+        ScreenLens Translator does not operate user accounts or store your translation history on our servers.
+      </p>
 
-        <h2 class="text-2xl font-semibold mt-8 mb-4 text-gray-800 border-b pb-2">5. Data Retention</h2>
-        <p class="mb-8 text-gray-700 leading-relaxed">We retain personal information only as long as necessary to fulfill the purposes for which it was collected, to satisfy legal, accounting, or reporting requirements, and to resolve disputes.</p>
+      <h2>3. Advertising &amp; Consent (Google AdMob &amp; UMP)</h2>
+      <p>
+        The free version of ScreenLens Translator displays native advertisements served by <strong>Google AdMob</strong>
+        (only on the Home and Translation History screens). Ads are never shown in overlays, the floating translation bubble,
+        the Accessibility Service, Settings, or the Premium screen.
+      </p>
+      <ul>
+        <li><strong>No Ads for Premium Subscribers:</strong> While an active ScreenLens Premium subscription is verified, the App displays no advertisements and makes no ad requests.</li>
+        <li><strong>Data Processed by Google AdMob:</strong> When ads are eligible to load, Google AdMob may collect and process technical and advertising data directly from your device, such as your Advertising ID (<code>AD_ID</code>), IP address (used for approximate location), device and app information, diagnostics, and ad interaction metrics.</li>
+        <li><strong>Consent Management (UMP):</strong> For users in the EEA, UK, and other applicable regions, the App uses Google&rsquo;s <strong>User Messaging Platform (UMP)</strong> to request and manage advertising consent before initializing Mobile Ads measurement. Where required, you can update or withdraw your consent anytime via <strong>Privacy Options</strong> inside the App.</li>
+        <li><strong>Device Ad Settings:</strong> You can also reset or restrict your Advertising ID in your Android device&rsquo;s Privacy / Ads settings.</li>
+      </ul>
+      <p>
+        For details on how Google processes advertising data, please review:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+        and
+        <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Technologies</a>.
+      </p>
 
-        <h2 class="text-2xl font-semibold mt-8 mb-4 text-gray-800 border-b pb-2">6. Your Rights and Choices</h2>
-        <p class="mb-3 text-gray-700">Depending on your jurisdiction, you may have certain rights regarding your personal information, including:</p>
-        <ul class="list-disc pl-6 mb-4 text-gray-700 space-y-2">
-            <li>The right to access or obtain a copy of your personal information.</li>
-            <li>The right to correct inaccurate or incomplete information.</li>
-            <li>The right to request deletion of your personal information.</li>
-            <li>The right to restrict or object to processing.</li>
-            <li>The right to data portability.</li>
-        </ul>
-        <p class="mb-8 text-gray-700 leading-relaxed">To exercise these rights or make inquiries about your information, contact us using the contact details below. We may need to verify your identity before processing requests.</p>
+      <h2>4. Subscriptions &amp; Payments (Google Play Billing)</h2>
+      <p>
+        ScreenLens Translator offers optional auto-renewing subscriptions (<strong>Monthly</strong> and <strong>Yearly</strong>
+        plans under <code>screenlens_premium</code>) to remove all advertisements.
+      </p>
+      <ul>
+        <li><strong>Payment Processing:</strong> All purchases, renewals, cancellations, and refunds are processed directly by <strong>Google Play Billing</strong>. We never receive, collect, or store your credit card or payment method details.</li>
+        <li><strong>Verification &amp; Entitlement:</strong> The App queries Google Play Billing to verify whether your Google Play account holds an active subscription and unlock ad-free access.</li>
+      </ul>
+      <p>
+        See <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice" target="_blank" rel="noopener noreferrer">Google Payments Privacy Notice</a>
+        for details on how Google handles billing information.
+      </p>
 
-        <h2 class="text-2xl font-semibold mt-8 mb-4 text-gray-800 border-b pb-2">7. Children’s Privacy</h2>
-        <p class="mb-8 text-gray-700 leading-relaxed">Our services are not directed to children under the age of 13 (or higher age where required by law). We do not knowingly collect personal information from children without parental consent. If we become aware that we have collected information from a child without proper consent, we will take steps to delete that information.</p>
+      <!--
+        Note: If you later enable Firebase AI (cloud translation), Cloud Firestore, or Cloud Functions
+        for server-side purchase verification, add a "Firebase Services" section here describing the exact
+        data sent to Firebase and update the Google Play Data Safety form accordingly.
+      -->
 
-        <h2 class="text-2xl font-semibold mt-8 mb-4 text-gray-800 border-b pb-2">8. International Transfers</h2>
-        <p class="mb-8 text-gray-700 leading-relaxed">Your information may be transferred to and processed in countries other than your country of residence. We will take steps to ensure an adequate level of protection for such transfers, using appropriate safeguards where required by law.</p>
+      <h2>5. How Information Is Shared</h2>
+      <p>
+        We do <strong>not</strong> sell, rent, or trade your personal information, screen captures, or translation text.
+        Screen content and translations remain on your device. Third-party data transmission occurs only through the
+        Google SDKs described above:
+      </p>
+      <ul>
+        <li><strong>Google AdMob &amp; UMP</strong> (for ad delivery, measurement, and consent on the free tier only).</li>
+        <li><strong>Google Play Billing</strong> (for subscription purchases, verification, and management).</li>
+        <li><strong>Google ML Kit</strong> (for downloading offline language models and standard SDK operation).</li>
+      </ul>
+      <p>
+        We may also disclose information if strictly required by law, regulation, legal process, or enforceable governmental request.
+      </p>
 
-        <h2 class="text-2xl font-semibold mt-8 mb-4 text-gray-800 border-b pb-2">9. Changes to This Privacy Policy</h2>
-        <p class="mb-8 text-gray-700 leading-relaxed">We may update this Privacy Policy from time to time. When we make changes, we will revise the effective date and, where required, provide notice of significant changes. Continued use of our services after changes indicates acceptance of the updated policy.</p>
+      <h2>6. Data Security &amp; Retention</h2>
+      <p>
+        We use reasonable technical safeguards to protect the App and minimize data collection. Local data (translation
+        history, preferences, and cached entitlement status) remains on your device only until you delete it, clear app
+        storage, or uninstall the App. Data processed by Google AdMob, UMP, Play Billing, or ML Kit is retained according
+        to Google&rsquo;s own privacy policies.
+      </p>
 
-        <h2 class="text-2xl font-semibold mt-8 mb-4 text-gray-800 border-b pb-2">10. Contact Us</h2>
-        <p class="mb-8 text-gray-700 leading-relaxed">If you have questions, concerns, or requests regarding this Privacy Policy, please contact us at:<br>
-        <strong class="text-gray-900">Email:</strong> <a href="mailto:abhishekverma954936@gmail.com" class="text-blue-600 hover:text-blue-800 hover:underline">abhishekverma954936@gmail.com</a></p>
+      <h2>7. Your Rights &amp; Data Deletion</h2>
+      <ul>
+        <li><strong>Delete Local Data:</strong> You can delete translation history inside the App, or remove all locally stored data by clearing the App&rsquo;s storage or uninstalling ScreenLens Translator.</li>
+        <li><strong>Manage Ad Consent:</strong> Adjust your consent preferences via <strong>Privacy Options</strong> in the App (where available) or reset your Advertising ID in Android Settings.</li>
+        <li><strong>Manage Subscriptions:</strong> Cancel or manage your subscription anytime in
+          <a href="https://play.google.com/store/account/subscriptions?sku=screenlens_premium&amp;package=screenlens.translate" target="_blank" rel="noopener noreferrer">Google Play Subscriptions</a>.
+        </li>
+        <li><strong>Regional Privacy Rights:</strong> Depending on your jurisdiction (such as EEA/UK GDPR or applicable state/national laws), you may have rights to access, correct, delete, or restrict processing of personal data, or contact us with privacy requests.</li>
+      </ul>
 
-        <h2 class="text-2xl font-semibold mt-8 mb-4 text-gray-800 border-b pb-2">11. Data Deletion</h2>
-        <p class="mb-8 text-gray-700 leading-relaxed">Since ScreenLens Translator processes all data locally on your device and does not store or transmit any personal information to our servers, there is no user data to delete. If you have any concerns, please contact us at <a href="mailto:abhishekverma954936@gmail.com" class="text-blue-600 hover:text-blue-800 hover:underline">abhishekverma954936@gmail.com</a>.</p>
-    </div>
+      <h2>8. Children&rsquo;s Privacy</h2>
+      <p>
+        ScreenLens Translator is not directed to children under the age of 13 (or the minimum age required in your jurisdiction).
+        We do not knowingly collect personal information from children. If you believe a child has provided personal information
+        through the App, please contact us so we can address it promptly.
+      </p>
+
+      <h2>9. International Data Transfers</h2>
+      <p>
+        Because Google&rsquo;s services (AdMob, UMP, Google Play Billing, and ML Kit) operate globally, technical, advertising,
+        and billing data processed by those services may be transferred to and processed outside your country of residence
+        in accordance with Google&rsquo;s safeguards and privacy terms.
+      </p>
+
+      <h2>10. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect app updates, new features, or legal requirements.
+        When we make changes, we will update the &ldquo;Effective Date / Last Updated&rdquo; date at the top of this page.
+        Continued use of the App after changes take effect constitutes acceptance of the revised policy.
+      </p>
+
+      <h2>11. Contact Us</h2>
+      <p>
+        If you have any questions, concerns, or privacy requests regarding ScreenLens Translator, please contact us at:<br />
+        <strong>Email:</strong> <a href="mailto:abhishekverma954936@gmail.com">abhishekverma954936@gmail.com</a>
+      </p>
+      <p>
+        See also our <a href="https://abhishekjhatiwal.netlify.app/screenlens-terms.html">Terms &amp; Conditions</a>.
+      </p>
+    </main>
+
+    <footer>
+      &copy; 2026 ScreenLens Translator. All rights reserved.
+    </footer>
+  </div>
 </body>
 </html>
